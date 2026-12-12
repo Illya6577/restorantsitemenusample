@@ -1,0 +1,6 @@
+{
+  "name": "СІАНЬ — Китайська кухня",
+  "description": "Авторський ресторан китайської кухні з доставкою та самовиносом: дім-сами ручної ліпки, качка по-пекінськи, сичуанський вок та колекційний чай.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
